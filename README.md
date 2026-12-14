@@ -5,23 +5,90 @@
 </picture>
 </p>
 
-I’m a full stack developer at **DKMECO Malaysia**, working directly with clients on CRM, help desk, e-signature and voice AI projects. I run discovery and demos, build the integrations, internal apps and tests, then train teams and hand the work over.
+I’m a full stack developer at **DKMECO Malaysia**, working directly with clients across Asia on CRM integrations, migrations and AI-powered support for brands including Toys“R”Us Asia, Jackery and Shokz, from discovery and statements of work to training and handover. In my own time I build AI agents and backends that have to hold up, and I publish how well they work.
 
-My portfolio is at **[cheepheng.github.io](https://cheepheng.github.io)**. It includes a [website showcase](https://cheepheng.github.io/#/showcase): a library of sites I’ve built that you can open and use live.
+My portfolio, **[cheepheng.github.io](https://cheepheng.github.io)**, runs every project below live, with its test results. You can also [download my CV](https://portfolio.doctorwilddoctorwild.workers.dev/Ng_Chee_Pheng_CV.pdf).
+
+## Projects you can try live
+
+Personal projects. Click a picture to open the live demo.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://cheepheng.github.io/#/integrations/flagdown"><img src="assets/demo-flagdown.jpg" width="100%" alt="Flagdown: a map of Johor Bahru and Singapore full of cars, beside a table comparing the average wait under each way of dispatching"></a>
+<p><b><a href="https://cheepheng.github.io/#/integrations/flagdown">Flagdown</a></b>: ride-hailing dispatch in Go on the real roads of Johor Bahru and Singapore. Matching everyone waiting together cuts the average rush-hour wait by <b>27%</b> against sending the nearest car, over 40 simulated rush hours in CI. As a gRPC service in Kubernetes, it takes <b>100 ride requests a second</b> without ever sending a car to two riders.</p>
+<p><sub>Go, gRPC, Docker, Kubernetes, WebAssembly, GitHub Actions. <a href="https://github.com/CheePheng/Flagdown">Code on GitHub</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://cheepheng.github.io/#/ai/ask-the-shelf"><img src="assets/demo-ask-the-shelf.jpg" width="100%" alt="Ask the Shelf: “How much are eggs in JB?” answered with a typical price of RM 13.50 and a price chart"></a>
+<p><b><a href="https://cheepheng.github.io/#/ai/ask-the-shelf">Ask the Shelf</a></b>: answers questions about grocery prices in Malaysia, in English or Malay, from 46.6 million government survey prices. The model only writes a checked plan and never sees a price. On 54 test questions it gets <b>49 right, against 24</b> for the same model writing SQL.</p>
+<p><sub>TypeScript, Python, DuckDB, Cloudflare Workers, Workers AI. <a href="https://github.com/CheePheng/AskTheShelf">Code on GitHub</a></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://cheepheng.github.io/#/integrations/seat-rush"><img src="assets/demo-seat-rush.jpg" width="100%" alt="Seat Rush: a concert seat map with 262 seats left, and a message that the bank timed out but the seat is still held"></a>
+<p><b><a href="https://cheepheng.github.io/#/integrations/seat-rush">Seat Rush</a></b>: a concert-ticket rush where you race 3,000 bots for 432 seats. The Java engine <b>never sells a seat twice or charges anyone twice</b>, even when the bank times out mid-payment. On every push, CI runs its 266 tests on PostgreSQL 18 and plays a whole show in its native image.</p>
+<p><sub>Java 25, Spring Boot 4.2, PostgreSQL 18, GraalVM native image, Testcontainers. <a href="https://github.com/CheePheng/SeatRush">Code on GitHub</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://cheepheng.github.io/#/ai/countercheck"><img src="assets/demo-countercheck.jpg" width="100%" alt="Countercheck: an in-tray of supplier invoices beside one invoice whose bank details have changed"></a>
+<p><b><a href="https://cheepheng.github.io/#/ai/countercheck">Countercheck</a></b>: an accounts-payable assistant. A model reads each invoice and quotes the page for every field; code checks the quotes, matches invoices to purchase orders and deliveries, and posts each approval exactly once. It gets <b>28 of 28</b> test invoices right with no false approvals, where a template parser reads 7.</p>
+<p><sub>Python, TypeScript, pydantic, Cloudflare Workers, Workers AI. <a href="https://github.com/CheePheng/Countercheck">Code on GitHub</a></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://cheepheng.github.io/#/integrations/bothways"><img src="assets/demo-bothways.jpg" width="100%" alt="Bothways: a sales CRM and a project board side by side, kept in sync, above a list of things that can go wrong"></a>
+<p><b><a href="https://cheepheng.github.io/#/integrations/bothways">Bothways</a></b>: a two-way sync between a sales CRM and project boards that stays correct through repeated, late and lost webhooks, rate limits, outages, crashes and clashing edits. A deterministic simulator runs <b>2,000 random failure scenarios</b> with no duplicates or lost edits, and you can switch off each protection to see what breaks.</p>
+<p><sub>TypeScript, React, Vitest, fast-check, Cloudflare Workers. <a href="https://github.com/CheePheng/Bothways">Code on GitHub</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://cheepheng.github.io/#/ai/support-desk"><img src="assets/demo-support-agent.jpg" width="100%" alt="The Obverse support agent: a customer’s return started in the chat, beside every step the agent took to answer"></a>
+<p><b><a href="https://cheepheng.github.io/#/ai/support-desk">Obverse support agent</a></b>: a support chat for an invented online store that answers with sources, looks up orders, starts returns and hands over to a person when it should. The rules live in code, every reply is checked before it’s sent, and it can’t be talked into a refund. With Gemma 4 26B it passes <b>49 of 53</b> practice chats, against 36 for Mistral Small 3.1.</p>
+<p><sub>TypeScript, React, Cloudflare Workers, D1, Workers AI</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://cheepheng.github.io/#/showcase"><img src="assets/demo-website-showcase.jpg" width="100%" alt="The website showcase: a library of twelve sites I’ve built, shown as large screenshots"></a>
+<p><b><a href="https://cheepheng.github.io/#/showcase">Website showcase</a></b>: twelve motion-design websites I’ve built, from three.js product scenes to shoppable lookbooks, running live inside my portfolio with desktop, tablet and phone views.</p>
+<p><sub>TypeScript, React, three.js, Web Components, Tailwind CSS, Web Animations API</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://cheepheng.github.io/#/ai/incident-lens"><img src="assets/demo-incidentlens.jpg" width="100%" alt="IncidentLens: “An AI that works out why a website broke”, with a recorded investigation of a slow checkout to replay"></a>
+<p><b><a href="https://cheepheng.github.io/#/ai/incident-lens">IncidentLens</a></b>: an agent that works out why a website is slow or failing through ten read-only MCP tools, then writes a root-cause report with every quote checked against the data. On seven simulated incidents it finds the cause in <b>five</b> and ignores a prompt injection planted in the logs. Every recorded run is published, right or wrong.</p>
+<p><sub>TypeScript, MCP, Cloudflare Workers, Workers AI, Durable Objects. <a href="https://github.com/CheePheng/IncidentLens">Code on GitHub</a></sub></p>
+</td>
+</tr>
+</table>
+
+### Also
+
+- **[Sunvest Group website](https://sunvestgroup.my)**, client work: I expanded a trilingual site for a Malaysian solar group to 42 pre-rendered pages, with 12 automated checks in CI, including SEO and sources.<br><sub>Astro, CI/CD</sub>
+- **[KinshipPro](https://kinshippro.vercel.app/)**: an installable Chinese kinship calculator with an offline database of 200+ terms, voice input and text-to-speech. [Code on GitHub](https://github.com/CheePheng/KinshipPro).<br><sub>React, TypeScript, PWA</sub>
+- **[PartyAI](https://github.com/CheePheng/PartyAI)**: 10+ pass-and-play party games with AI-generated prompts, private turns, scoring and accessibility settings.<br><sub>React, TypeScript, Gemini API</sub>
+- **[AdCopyGen](https://github.com/CheePheng/AdCopyGen)**: ad copy in eight formats and eight tones, with structured JSON output, retry handling and saved favourites.<br><sub>Next.js, TypeScript, Groq API</sub>
+- **[Huang Furniture](https://cheepheng.github.io/huang-furniture/)**: a responsive website for a luxury furniture shop, in Chinese and English.<br><sub>HTML, CSS, JavaScript</sub>
 
 ## Client work at DKMECO Malaysia
 
 *Full Stack Developer (Client Facing), May 2026 to now, remote*
 
-<img src="assets/cable-red.svg" width="12" height="12" align="center" alt="">&nbsp; **Zendesk to Intercom Fin migration for Toys“R”Us Asia.** I own the migration end to end, from the Node.js migration tool I built on the Zendesk API with OAuth to the progress meetings with the client. I moved customer records, ticket history and tags into Intercom Fin, mapped ticket fields and forms, and rebuilt Zendesk triggers and automations as Fin workflows. I verified the message text on all 73 pilot tickets, plus timestamps and attachments, and tested the Messenger and customer satisfaction (CSAT) workflows.
+I’m on the team that delivers Intercom Fin, HubSpot, DocuSign and Sumsub for clients across Asia. I run discovery, write statements of work and estimates, build prototypes, demos and integrations, and see them through testing, training and handover.
 
-<img src="assets/cable-orange.svg" width="12" height="12" align="center" alt="">&nbsp; **Two-way HubSpot and monday.com sync, with a Deal Cockpit.** Deals, contacts and companies stay in sync across three monday.com boards through Cloudflare Workers, with duplicate prevention, retries and daily reconciliation, all covered by 500+ automated tests. The embedded React Deal Cockpit adds KPI and Kanban views, live HubSpot search, and editing for deal associations and line items.
+<img src="assets/cable-red.svg" width="12" height="12" align="center" alt="">&nbsp; **Zendesk to Intercom Fin migration for Toys“R”Us Asia.** I turned a colleague’s copy script into a full Node.js migration tool, with 20 parallel workers, customer import and a copy checker, that moved **400,000+ tickets** with their full history in a rehearsal and **210,000+ customers** into the live workspace. I migrated 24 ticket types, 273 fields and 143 tags, verified all 73 pilot tickets, tested the triggers rebuilt as Fin workflows and prepared the comparison reports shown to the client.
 
-<img src="assets/cable-green.svg" width="12" height="12" align="center" alt="">&nbsp; **Japanese-language voice AI for Jackery.** A proof of concept with ElevenLabs and Zendesk Talk that answers from the knowledge base, looks up orders and returns, and transfers calls to an agent over SIP with the Zendesk ticket’s context.
+<img src="assets/cable-orange.svg" width="12" height="12" align="center" alt="">&nbsp; **Two-way HubSpot and monday.com sync, with a Deal Cockpit.** Built and deployed on Cloudflare Workers for DKMECO’s sales team, it keeps **94,000+ contacts**, 28,000+ companies and 8,600+ deals in step across four boards with signed webhooks, retries and daily reconciliation, and it imported 29,000+ historical activities in one run with zero failures. The embedded React Deal Cockpit adds KPI and Kanban views, live HubSpot search, and editing for deal associations and line items. It’s backed by **4,700+ automated tests**.
 
-<img src="assets/cable-blue.svg" width="12" height="12" align="center" alt="">&nbsp; **Intercom Fin on Telegram and Lark.** Two-way handoff between the bot and support agents, plus demos of database-backed email replies and booking.
+<img src="assets/cable-green.svg" width="12" height="12" align="center" alt="">&nbsp; **Multilingual voice AI for Jackery.** I designed a voice AI that answers after-hours and overflow calls in Japanese, English and European languages through ElevenLabs and Zendesk Talk, with a Cloudflare Workers layer for order, shipping and return lookups, and hands calls to an agent over SIP with the Zendesk ticket’s context. Also an in-app chat that connects Jackery’s own UI to Intercom Fin’s Agent API, escalating to Zendesk.
 
-**DocuSign IAM Bootcamp, course 2.** I created the training deck and built the vendor onboarding demo with Workflow Builder, Agreement Desk and Agreement Manager, following one workflow from request intake to eSignature and agreement management.
+<img src="assets/cable-blue.svg" width="12" height="12" align="center" alt="">&nbsp; **Intercom Fin on Telegram and Lark.** Built on Cloudflare Workers, with two-way handoff between the bot and support agents, plus demos of database-backed email replies and booking.
+
+**DocuSign IAM Bootcamp, course 2.** I’m building Course 2 of a DocuSign IAM Bootcamp run with DocuSign for its customers in Singapore and reviewed by DocuSign’s solution engineers: the training deck and a vendor onboarding demo that follows one journey from request intake to eSignature and agreement management, across Workflow Builder, Agreement Desk and Agreement Manager. I passed both DocuSign IAM certifications within two months of starting on DocuSign.
+
+**Presales, plans and training.** I led a client’s HubSpot onboarding training (seven two-hour sessions), and wrote the technical plan and 40 person-day estimate for a robotics company’s n8n integration of HubSpot, Lark and Kingdee Cloud, which the client accepted pending its internal approval. I’ve written statements of work for DocuSign IAM workflows and a HubSpot CRM integration, answered a payments company’s questions on Intercom security and data residency, been the technical contact for a Singapore home-services platform’s Fin rebooking proof of concept, built an ElevenLabs voice demo for a Taipei hotel, and helped prepare Shokz’s business case and demo for Fin for Salesforce. I also worked the DKMECO and Intercom Fin booth at TOKEN2049 Singapore.
 
 ## Before that, at PGL Vision
 
@@ -32,37 +99,33 @@ My portfolio is at **[cheepheng.github.io](https://cheepheng.github.io)**. It in
 - **Field production and crew time log**, with offline data entry, role-based access, validation, and PDF and CSV exports for operations and payroll.
 - **Equipment inspection and maintenance**, a multilingual app for pre-start checklists and photo records of defects, with downtime tracking, maintenance schedules and fleet dashboards.
 
-## Things I build in my own time
-
-- **[Flagdown](https://cheepheng.github.io/#/integrations/flagdown)**: a ride-hailing dispatcher on the real roads of Johor Bahru and Singapore that runs two ways of dispatching side by side: the nearest free car, or matching everyone waiting together. Over 40 simulated rush hours in CI, matching together cuts the average wait by 27%. It also runs as a gRPC service that CI load-tests in Kubernetes on every push, at 100 ride requests a second, without ever sending a car to two riders. [Code on GitHub](https://github.com/CheePheng/Flagdown).<br><sub>Go, gRPC, Docker, Kubernetes, WebAssembly, TypeScript, GitHub Actions</sub>
-- **[Seat Rush](https://cheepheng.github.io/#/integrations/seat-rush)**: a concert-ticket rush where you race 3,000 bots for 432 seats. The Java engine never sells a seat twice or charges anyone twice, even when the bank times out mid-payment. You play it in the browser on a model of its rules; the engine itself runs its tests on PostgreSQL 18 and plays a whole show in its native image on every push. [Code on GitHub](https://github.com/CheePheng/SeatRush).<br><sub>Java 25, Spring Boot 4.2, PostgreSQL 18, GraalVM native image, Testcontainers, TypeScript, Preact, GitHub Actions</sub>
-- **[AI Interview Copilot](https://github.com/CheePheng/CoPilot)**: a desktop app that transcribes speech, spots interview questions and suggests answers in an overlay, using local or cloud AI.<br><sub>Electron, React, TypeScript, Ollama, Claude API</sub>
-- **[KinshipPro](https://kinshippro.vercel.app/)**: an installable Chinese kinship calculator with an offline database of 200+ terms, voice input and text-to-speech. [Code on GitHub](https://github.com/CheePheng/KinshipPro).<br><sub>React, TypeScript, PWA</sub>
-- **[PartyAI](https://github.com/CheePheng/PartyAI)**: 10+ pass-and-play party games with AI-generated prompts, private turns, scoring and accessibility settings.<br><sub>React, TypeScript, Gemini API</sub>
-- **[AdCopyGen](https://github.com/CheePheng/AdCopyGen)**: ad copy in eight formats and eight tones, with structured JSON output, retry handling and saved favourites.<br><sub>Next.js, TypeScript, Groq API</sub>
-- **[Huang Furniture](https://cheepheng.github.io/huang-furniture/)**: a responsive website for a luxury furniture shop, in Chinese and English.<br><sub>HTML, CSS, JavaScript</sub>
-- **[Website showcase](https://cheepheng.github.io/#/showcase)**: motion-design websites I’ve built, from three.js product scenes to shoppable lookbooks, running live inside my portfolio with desktop, tablet and phone views.<br><sub>TypeScript, React, three.js, Web Components, Tailwind CSS, Web Animations API</sub>
-
 ## Skills
 
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-  <img src="assets/skills-light.svg" width="620" alt="Icons for TypeScript, JavaScript, Java, Python, C#, React, Next.js, Astro, Tailwind CSS, Electron, Node.js, Spring, .NET, GraphQL, Cloudflare, Cloudflare Workers, PostgreSQL, MySQL, MongoDB, Supabase, Docker, AWS, Azure, Linux, GitHub Actions and Vitest.">
+  <img src="assets/skills-light.svg" width="668" alt="Icons for TypeScript, JavaScript, Java, Go, Python, C#, React, Next.js, Astro, Tailwind CSS, Electron, Node.js, Spring, .NET, GraphQL, Cloudflare, Cloudflare Workers, PostgreSQL, MySQL, MongoDB, Supabase, Docker, Kubernetes, AWS, Azure, Linux, GitHub Actions and Vitest.">
 </picture>
 </p>
 
 | Area | What I use |
 | --- | --- |
 | Programming languages | TypeScript, JavaScript, Java, Go, Python, C#, SQL, PHP, C++, Bash |
-| Frontend | React, Next.js, Astro, Vite, Tailwind CSS, shadcn/ui, Motion, Zustand, Electron, Ionic, PWAs |
-| Backend and APIs | Node.js, Spring Boot, .NET MVC, Java RMI, REST, GraphQL, webhooks, OAuth 2.0, WebAuthn passkeys, microservices |
-| Data | PostgreSQL, MySQL, MongoDB, Supabase, Cloudflare D1 and KV |
-| Cloud and delivery | Cloudflare Workers, AWS, Azure, Docker, Linux, GitHub Actions, CI/CD, Vercel, Maven |
-| AI and voice | Claude API, Gemini API, Groq, Ollama, Workers AI, ElevenLabs, SIP, Web Speech API |
-| Business platforms | Intercom Fin, Zendesk, HubSpot, monday.com, Salesforce, DocuSign IAM, Telegram and Lark bots |
-| Testing | Vitest, JUnit, user acceptance testing, migration validation |
-| Languages I speak | English (fluent), Mandarin (lower intermediate), Bahasa Malaysia (basic) |
+| AI and agents | LLM agents and tool calling, evals, RAG, MCP, structured outputs, document extraction, voice agents, with Workers AI, Claude API, Gemini API, Groq, Ollama and ElevenLabs |
+| Frontend | React, Next.js, Astro, Vite, Tailwind CSS, shadcn/ui, Motion, three.js, Preact, Zustand, Electron, Ionic, WebAssembly, Web Speech API, PWAs |
+| Backend and APIs | Node.js, Spring Boot, gRPC, .NET MVC, REST, GraphQL, webhooks, OAuth 2.0, WebAuthn passkeys, SIP, microservices |
+| Data | PostgreSQL, MySQL, DuckDB, MongoDB, Supabase, Firebase, Cloudflare D1 and KV |
+| Cloud and delivery | Cloudflare Workers and Durable Objects, Docker, Kubernetes, AWS, Azure, Vercel, Linux, GitHub Actions, CI/CD, GraalVM native image, Maven |
+| Testing | Vitest, pytest, JUnit, Testcontainers, Playwright, property-based testing, fuzzing, load testing, user acceptance testing, migration validation |
+| Business platforms | Intercom Fin, Zendesk, HubSpot, monday.com, DocuSign IAM, Salesforce, Sumsub, Asana, Telegram and Lark bots |
+| Languages I speak | English (fluent), Mandarin (conversational, used daily at work), Bahasa Malaysia (basic) |
+
+## Certifications
+
+- **Certified Docusign IAM Implementation Consultant**, Docusign, 2026
+- **Certified Docusign IAM Integration & Extension Developer**, Docusign, 2026
+- **Asana Partner Foundations** (9 courses), Asana, 2026
+- **Make Partner Sales Training**, Make, 2026
 
 ## Education
 
@@ -72,4 +135,4 @@ My portfolio is at **[cheepheng.github.io](https://cheepheng.github.io)**. It in
 
 ## Get in touch
 
-I’m open to full stack developer, forward deployed engineer, solutions engineer, integration engineer and AI engineer roles, whether remote, hybrid or on-site. Email me at [cheephengcheepheng@outlook.com](mailto:cheephengcheepheng@outlook.com) or connect on [LinkedIn](https://www.linkedin.com/in/chee-pheng-ng-9557351ba/).
+I’m open to full stack developer, forward deployed engineer, solutions engineer, integration engineer and AI engineer roles, remote or hybrid in Malaysia or Singapore. Email me at [cheephengcheepheng@outlook.com](mailto:cheephengcheepheng@outlook.com), connect on [LinkedIn](https://www.linkedin.com/in/chee-pheng-ng-9557351ba/), or [download my CV](https://portfolio.doctorwilddoctorwild.workers.dev/Ng_Chee_Pheng_CV.pdf).
