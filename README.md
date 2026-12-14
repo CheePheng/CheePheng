@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-I’m a full stack developer at **DKMECO Malaysia**, working directly with clients across Asia on CRM integrations, migrations and AI-powered support for brands including Toys“R”Us Asia, Jackery and Shokz, from discovery and statements of work to training and handover. In my own time I build AI agents and backends that have to hold up, and I publish how well they work.
+I’m a full stack developer working directly with clients across Asia on CRM integrations, migrations and AI-powered support for brands including Toys“R”Us Asia, Jackery and Shokz, from discovery and statements of work to training and handover. In my own time I build AI agents and backends that have to hold up, and I publish how well they work.
 
 My portfolio, **[cheepheng.github.io](https://cheepheng.github.io)**, runs every project below live, with its test results. You can also [download my CV](https://portfolio.doctorwilddoctorwild.workers.dev/Ng_Chee_Pheng_CV.pdf).
 
@@ -72,7 +72,7 @@ Personal projects. Click a picture to open the live demo.
 - **[AdCopyGen](https://github.com/CheePheng/AdCopyGen)**: ad copy in eight formats and eight tones, with structured JSON output, retry handling and saved favourites.<br><sub>Next.js, TypeScript, Groq API</sub>
 - **[Huang Furniture](https://cheepheng.github.io/huang-furniture/)**: a responsive website for a luxury furniture shop, in Chinese and English.<br><sub>HTML, CSS, JavaScript</sub>
 
-## Client work at DKMECO Malaysia
+## Client work
 
 *Full Stack Developer (Client Facing), May 2026 to now, remote*
 
@@ -80,7 +80,7 @@ I’m on the team that delivers Intercom Fin, HubSpot, DocuSign and Sumsub for c
 
 <img src="assets/cable-red.svg" width="12" height="12" align="center" alt="">&nbsp; **Zendesk to Intercom Fin migration for Toys“R”Us Asia.** I turned a colleague’s copy script into a full Node.js migration tool, with 20 parallel workers, customer import and a copy checker, that moved **400,000+ tickets** with their full history in a rehearsal and **210,000+ customers** into the live workspace. I migrated 24 ticket types, 273 fields and 143 tags, verified all 73 pilot tickets, tested the triggers rebuilt as Fin workflows and prepared the comparison reports shown to the client.
 
-<img src="assets/cable-orange.svg" width="12" height="12" align="center" alt="">&nbsp; **Two-way HubSpot and monday.com sync, with a Deal Cockpit.** Built and deployed on Cloudflare Workers for DKMECO’s sales team, it keeps **94,000+ contacts**, 28,000+ companies and 8,600+ deals in step across four boards with signed webhooks, retries and daily reconciliation, and it imported 29,000+ historical activities in one run with zero failures. The embedded React Deal Cockpit adds KPI and Kanban views, live HubSpot search, and editing for deal associations and line items. It’s backed by **4,700+ automated tests**.
+<img src="assets/cable-orange.svg" width="12" height="12" align="center" alt="">&nbsp; **Two-way HubSpot and monday.com sync, with a Deal Cockpit.** Built and deployed on Cloudflare Workers for our own sales team, it keeps **94,000+ contacts**, 28,000+ companies and 8,600+ deals in step across four boards with signed webhooks, retries and daily reconciliation, and it imported 29,000+ historical activities in one run with zero failures. The embedded React Deal Cockpit adds KPI and Kanban views, live HubSpot search, and editing for deal associations and line items. It’s backed by **4,700+ automated tests**.
 
 <img src="assets/cable-green.svg" width="12" height="12" align="center" alt="">&nbsp; **Multilingual voice AI for Jackery.** I designed a voice AI that answers after-hours and overflow calls in Japanese, English and European languages through ElevenLabs and Zendesk Talk, with a Cloudflare Workers layer for order, shipping and return lookups, and hands calls to an agent over SIP with the Zendesk ticket’s context. Also an in-app chat that connects Jackery’s own UI to Intercom Fin’s Agent API, escalating to Zendesk.
 
@@ -88,7 +88,7 @@ I’m on the team that delivers Intercom Fin, HubSpot, DocuSign and Sumsub for c
 
 **DocuSign IAM Bootcamp, course 2.** I’m building Course 2 of a DocuSign IAM Bootcamp run with DocuSign for its customers in Singapore and reviewed by DocuSign’s solution engineers: the training deck and a vendor onboarding demo that follows one journey from request intake to eSignature and agreement management, across Workflow Builder, Agreement Desk and Agreement Manager. I passed both DocuSign IAM certifications within two months of starting on DocuSign.
 
-**Presales, plans and training.** I led a client’s HubSpot onboarding training (seven two-hour sessions), and wrote the technical plan and 40 person-day estimate for a robotics company’s n8n integration of HubSpot, Lark and Kingdee Cloud, which the client accepted pending its internal approval. I’ve written statements of work for DocuSign IAM workflows and a HubSpot CRM integration, answered a payments company’s questions on Intercom security and data residency, been the technical contact for a Singapore home-services platform’s Fin rebooking proof of concept, built an ElevenLabs voice demo for a Taipei hotel, and helped prepare Shokz’s business case and demo for Fin for Salesforce. I also worked the DKMECO and Intercom Fin booth at TOKEN2049 Singapore.
+**Presales, plans and training.** I led a client’s HubSpot onboarding training (seven two-hour sessions), and wrote the technical plan and 40 person-day estimate for a robotics company’s n8n integration of HubSpot, Lark and Kingdee Cloud, which the client accepted pending its internal approval. I’ve written statements of work for DocuSign IAM workflows and a HubSpot CRM integration, answered a payments company’s questions on Intercom security and data residency, been the technical contact for a Singapore home-services platform’s Fin rebooking proof of concept, built an ElevenLabs voice demo for a Taipei hotel, and helped prepare Shokz’s business case and demo for Fin for Salesforce. I also worked our booth with Intercom Fin at TOKEN2049 Singapore.
 
 ## Before that, at PGL Vision
 
