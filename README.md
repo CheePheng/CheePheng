@@ -34,6 +34,8 @@ My portfolio is at **[cheepheng.github.io](https://cheepheng.github.io)**. It in
 
 ## Things I build in my own time
 
+- **[Flagdown](https://cheepheng.github.io/#/integrations/flagdown)**: a ride-hailing dispatcher on the real roads of Johor Bahru and Singapore that runs two ways of dispatching side by side: the nearest free car, or matching everyone waiting together. Over 40 simulated rush hours in CI, matching together cuts the average wait by 27%. It also runs as a gRPC service that CI load-tests in Kubernetes on every push, at 100 ride requests a second, without ever sending a car to two riders. [Code on GitHub](https://github.com/CheePheng/Flagdown).<br><sub>Go, gRPC, Docker, Kubernetes, WebAssembly, TypeScript, GitHub Actions</sub>
+- **[Seat Rush](https://cheepheng.github.io/#/integrations/seat-rush)**: a concert-ticket rush where you race 3,000 bots for 432 seats. The Java engine never sells a seat twice or charges anyone twice, even when the bank times out mid-payment. You play it in the browser on a model of its rules; the engine itself runs its tests on PostgreSQL 18 and plays a whole show in its native image on every push. [Code on GitHub](https://github.com/CheePheng/SeatRush).<br><sub>Java 25, Spring Boot 4.2, PostgreSQL 18, GraalVM native image, Testcontainers, TypeScript, Preact, GitHub Actions</sub>
 - **[AI Interview Copilot](https://github.com/CheePheng/CoPilot)**: a desktop app that transcribes speech, spots interview questions and suggests answers in an overlay, using local or cloud AI.<br><sub>Electron, React, TypeScript, Ollama, Claude API</sub>
 - **[KinshipPro](https://kinshippro.vercel.app/)**: an installable Chinese kinship calculator with an offline database of 200+ terms, voice input and text-to-speech. [Code on GitHub](https://github.com/CheePheng/KinshipPro).<br><sub>React, TypeScript, PWA</sub>
 - **[PartyAI](https://github.com/CheePheng/PartyAI)**: 10+ pass-and-play party games with AI-generated prompts, private turns, scoring and accessibility settings.<br><sub>React, TypeScript, Gemini API</sub>
@@ -52,7 +54,7 @@ My portfolio is at **[cheepheng.github.io](https://cheepheng.github.io)**. It in
 
 | Area | What I use |
 | --- | --- |
-| Programming languages | TypeScript, JavaScript, Java, Python, C#, SQL, PHP, C++, Bash |
+| Programming languages | TypeScript, JavaScript, Java, Go, Python, C#, SQL, PHP, C++, Bash |
 | Frontend | React, Next.js, Astro, Vite, Tailwind CSS, shadcn/ui, Motion, Zustand, Electron, Ionic, PWAs |
 | Backend and APIs | Node.js, Spring Boot, .NET MVC, Java RMI, REST, GraphQL, webhooks, OAuth 2.0, WebAuthn passkeys, microservices |
 | Data | PostgreSQL, MySQL, MongoDB, Supabase, Cloudflare D1 and KV |
