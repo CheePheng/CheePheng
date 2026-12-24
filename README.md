@@ -7,11 +7,11 @@
 
 I’m a full stack developer working directly with clients across Asia on CRM integrations, migrations and AI-powered support for brands including Toys“R”Us Asia, Jackery and Shokz, from discovery and statements of work to training and handover. In my own time I build AI agents and backends that have to hold up, and I publish how well they work.
 
-My portfolio, **[cheepheng.github.io](https://cheepheng.github.io)**, runs every project below live, with its test results. You can also [download my CV](https://portfolio.doctorwilddoctorwild.workers.dev/Ng_Chee_Pheng_CV.pdf).
+My portfolio, **[cheepheng.github.io](https://cheepheng.github.io)**, lets you try every project below and see its test results. You can also [download my CV](https://portfolio.doctorwilddoctorwild.workers.dev/Ng_Chee_Pheng_CV.pdf).
 
-## Projects you can try live
+## Projects you can try
 
-Personal projects. Click a picture to open the live demo.
+Personal projects. Click a picture to open the demo.
 
 <table>
 <tr>
@@ -21,9 +21,9 @@ Personal projects. Click a picture to open the live demo.
 <p><sub>Go, gRPC, Docker, Kubernetes, WebAssembly, GitHub Actions. <a href="https://github.com/CheePheng/Flagdown">Code on GitHub</a></sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://cheepheng.github.io/#/ai/ask-the-shelf"><img src="assets/demo-ask-the-shelf.jpg" width="100%" alt="Ask the Shelf: “How much are eggs in JB?” answered with a typical price of RM 13.50 and a price chart"></a>
-<p><b><a href="https://cheepheng.github.io/#/ai/ask-the-shelf">Ask the Shelf</a></b>: answers questions about grocery prices in Malaysia, in English or Malay, from 46.6 million government survey prices. The model only writes a checked plan and never sees a price. On 54 test questions it gets <b>49 right, against 24</b> for the same model writing SQL.</p>
-<p><sub>TypeScript, Python, DuckDB, Cloudflare Workers, Workers AI. <a href="https://github.com/CheePheng/AskTheShelf">Code on GitHub</a></sub></p>
+<a href="https://cheepheng.github.io/#/ai/by-the-book"><img src="assets/demo-by-the-book.jpg" width="100%" alt="By the Book: 102 of 150 cases solved against 76, above a conversation in which the standard agent makes up an address and By the Book finds the real one"></a>
+<p><b><a href="https://cheepheng.github.io/#/ai/by-the-book">By the Book</a></b>: a customer service agent that checks every offer and every change against the company’s written policy before it goes out. On 150 cases of Sierra’s public tau-bench 2.0 that nobody had looked at, it solves <b>102, against 76</b> for the standard agent on the same small model (95% range of the gain: 9 to 26 points). The gain comes from the phone company’s cases. The demo plays back two recorded conversations.</p>
+<p><sub>Python, gpt-oss-20b, llama.cpp, pytest, React, TypeScript</sub></p>
 </td>
 </tr>
 <tr>
@@ -33,9 +33,9 @@ Personal projects. Click a picture to open the live demo.
 <p><sub>Java 25, Spring Boot 4.2, PostgreSQL 18, GraalVM native image, Testcontainers. <a href="https://github.com/CheePheng/SeatRush">Code on GitHub</a></sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://cheepheng.github.io/#/ai/countercheck"><img src="assets/demo-countercheck.jpg" width="100%" alt="Countercheck: an in-tray of supplier invoices beside one invoice whose bank details have changed"></a>
-<p><b><a href="https://cheepheng.github.io/#/ai/countercheck">Countercheck</a></b>: an accounts-payable assistant. A model reads each invoice and quotes the page for every field; code checks the quotes, matches invoices to purchase orders and deliveries, and posts each approval exactly once. It gets <b>28 of 28</b> test invoices right with no false approvals, where a template parser reads 7.</p>
-<p><sub>Python, TypeScript, pydantic, Cloudflare Workers, Workers AI. <a href="https://github.com/CheePheng/Countercheck">Code on GitHub</a></sub></p>
+<a href="https://cheepheng.github.io/#/ai/ask-the-shelf"><img src="assets/demo-ask-the-shelf.jpg" width="100%" alt="Ask the Shelf: “How much are eggs in JB?” answered with a typical price of RM 13.50 and a price chart"></a>
+<p><b><a href="https://cheepheng.github.io/#/ai/ask-the-shelf">Ask the Shelf</a></b>: answers questions about grocery prices in Malaysia, in English or Malay, from 46.6 million government survey prices. The model only writes a checked plan and never sees a price. On 54 test questions it gets <b>49 right, against 24</b> for the same model writing SQL.</p>
+<p><sub>TypeScript, Python, DuckDB, Cloudflare Workers, Workers AI. <a href="https://github.com/CheePheng/AskTheShelf">Code on GitHub</a></sub></p>
 </td>
 </tr>
 <tr>
@@ -45,21 +45,28 @@ Personal projects. Click a picture to open the live demo.
 <p><sub>TypeScript, React, Vitest, fast-check, Cloudflare Workers. <a href="https://github.com/CheePheng/Bothways">Code on GitHub</a></sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://cheepheng.github.io/#/ai/support-desk"><img src="assets/demo-support-agent.jpg" width="100%" alt="The Obverse support agent: a customer’s return started in the chat, beside every step the agent took to answer"></a>
-<p><b><a href="https://cheepheng.github.io/#/ai/support-desk">Obverse support agent</a></b>: a support chat for an invented online store that answers with sources, looks up orders, starts returns and hands over to a person when it should. The rules live in code, every reply is checked before it’s sent, and it can’t be talked into a refund. With Gemma 4 26B it passes <b>49 of 53</b> practice chats, against 36 for Mistral Small 3.1.</p>
-<p><sub>TypeScript, React, Cloudflare Workers, D1, Workers AI</sub></p>
+<a href="https://cheepheng.github.io/#/ai/countercheck"><img src="assets/demo-countercheck.jpg" width="100%" alt="Countercheck: an in-tray of supplier invoices beside one invoice whose bank details have changed"></a>
+<p><b><a href="https://cheepheng.github.io/#/ai/countercheck">Countercheck</a></b>: an accounts-payable assistant. A model reads each invoice and quotes the page for every field; code checks the quotes, matches invoices to purchase orders and deliveries, and posts each approval exactly once. It gets <b>28 of 28</b> test invoices right with no false approvals, where a template parser reads 7.</p>
+<p><sub>Python, TypeScript, pydantic, Cloudflare Workers, Workers AI. <a href="https://github.com/CheePheng/Countercheck">Code on GitHub</a></sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://cheepheng.github.io/#/showcase"><img src="assets/demo-website-showcase.jpg" width="100%" alt="The website showcase: a library of twelve sites I’ve built, shown as large screenshots"></a>
-<p><b><a href="https://cheepheng.github.io/#/showcase">Website showcase</a></b>: twelve motion-design websites I’ve built, from three.js product scenes to shoppable lookbooks, running live inside my portfolio with desktop, tablet and phone views.</p>
-<p><sub>TypeScript, React, three.js, Web Components, Tailwind CSS, Web Animations API</sub></p>
+<a href="https://cheepheng.github.io/#/ai/support-desk"><img src="assets/demo-support-agent.jpg" width="100%" alt="The Obverse support agent: a customer’s return started in the chat, beside every step the agent took to answer"></a>
+<p><b><a href="https://cheepheng.github.io/#/ai/support-desk">Obverse support agent</a></b>: a support chat for an invented online store that answers with sources, looks up orders, starts returns and hands over to a person when it should. The rules live in code, every reply is checked before it’s sent, and it can’t be talked into a refund. With Gemma 4 26B it passes <b>49 of 53</b> practice chats, against 36 for Mistral Small 3.1.</p>
+<p><sub>TypeScript, React, Cloudflare Workers, D1, Workers AI</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://cheepheng.github.io/#/ai/incident-lens"><img src="assets/demo-incidentlens.jpg" width="100%" alt="IncidentLens: “An AI that works out why a website broke”, with a recorded investigation of a slow checkout to replay"></a>
 <p><b><a href="https://cheepheng.github.io/#/ai/incident-lens">IncidentLens</a></b>: an agent that works out why a website is slow or failing through ten read-only MCP tools, then writes a root-cause report with every quote checked against the data. On seven simulated incidents it finds the cause in <b>five</b> and ignores a prompt injection planted in the logs. Every recorded run is published, right or wrong.</p>
 <p><sub>TypeScript, MCP, Cloudflare Workers, Workers AI, Durable Objects. <a href="https://github.com/CheePheng/IncidentLens">Code on GitHub</a></sub></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://cheepheng.github.io/#/showcase"><img src="assets/demo-website-showcase.jpg" width="100%" alt="Six of the twelve sites in the website showcase, shown as large screenshots"></a>
+<p><b><a href="https://cheepheng.github.io/#/showcase">Website showcase</a></b>: twelve motion-design websites I’ve built, from three.js product scenes to shoppable lookbooks, running live inside my portfolio with desktop, tablet and phone views.</p>
+<p><sub>TypeScript, React, three.js, Web Components, Tailwind CSS, Web Animations API</sub></p>
 </td>
 </tr>
 </table>
@@ -76,7 +83,7 @@ Personal projects. Click a picture to open the live demo.
 
 *Full Stack Developer (Client Facing), May 2026 to now, remote*
 
-I’m on the team that delivers Intercom Fin, HubSpot, DocuSign and Sumsub for clients across Asia. I run discovery, write statements of work and estimates, build prototypes, demos and integrations, and see them through testing, training and handover.
+I’m on the team that delivers Intercom Fin, HubSpot, Docusign and Sumsub for clients across Asia. I run discovery, write statements of work and estimates, build prototypes, demos and integrations, and see them through testing, training and handover.
 
 <img src="assets/cable-red.svg" width="12" height="12" align="center" alt="">&nbsp; **Zendesk to Intercom Fin migration for Toys“R”Us Asia.** I turned a colleague’s copy script into a full Node.js migration tool, with 20 parallel workers, customer import and a copy checker, that moved **all 407,871 tickets** since 2019 with their full history and **210,000+ customers** into the live workspace, with zero failures in the final run. I mapped 24 ticket types, 273 fields and 143 tags and verified all 73 pilot tickets. In December I took over the technical side from the project lead as Toys“R”Us Thailand went live: I built the Fin workflows that turn new chats into tickets and close resolved ones, and traced the email faults reported after go-live.
 
@@ -86,9 +93,9 @@ I’m on the team that delivers Intercom Fin, HubSpot, DocuSign and Sumsub for c
 
 <img src="assets/cable-blue.svg" width="12" height="12" align="center" alt="">&nbsp; **Intercom Fin on Telegram and Lark.** Built on Cloudflare Workers, with two-way handoff between the bot and support agents, plus demos of database-backed email replies and booking.
 
-**DocuSign IAM Bootcamp.** I built Course 2 of a DocuSign IAM Bootcamp run with DocuSign for its customers in Singapore and reviewed by DocuSign’s solution engineers: the training deck and a vendor onboarding demo that follows one journey from request intake to eSignature and agreement management, across Workflow Builder, Agreement Desk and Agreement Manager. I’ve since taken over Course 1 as well, for the first run, planned for January 2027. I passed both DocuSign IAM certifications within two months of starting on DocuSign.
+**Docusign IAM Bootcamp.** I built Course 2 of a Docusign IAM Bootcamp run with Docusign for its customers in Singapore and reviewed by Docusign’s solution engineers: the training deck and a vendor onboarding demo that follows one journey from request intake to eSignature and agreement management, across Workflow Builder, Agreement Desk and Agreement Manager. I’ve since taken over Course 1 as well, for the first run, planned for January 2027. I passed both Docusign IAM certifications within two months of starting on Docusign.
 
-**Presales, plans and training.** I led a client’s HubSpot onboarding training (seven two-hour sessions), and wrote the technical plan and 40 person-day estimate for a robotics company’s n8n integration of HubSpot, Lark and Kingdee Cloud, which the client accepted pending its internal approval. I’ve written statements of work for DocuSign IAM workflows and a HubSpot CRM integration, co-written a Singapore hotel’s statement of work and 16-week plan for Fin across web chat, WhatsApp, Facebook, Instagram and email, attended the briefing for a GenAI virtual-assistant tender and written our follow-up technical questions, answered a payments company’s questions on Intercom security and data residency, been the technical contact for a Singapore home-services platform’s Fin rebooking proof of concept, built an ElevenLabs voice demo for a Taipei hotel, and helped prepare Shokz’s business case and demo for Fin for Salesforce. I also worked our booth with Intercom Fin at TOKEN2049 Singapore.
+**Presales, plans and training.** I led a client’s HubSpot onboarding training (seven two-hour sessions), and wrote the technical plan and 40 person-day estimate for a robotics company’s n8n integration of HubSpot, Lark and Kingdee Cloud, which the client accepted pending its internal approval. I’ve written statements of work for Docusign IAM workflows and a HubSpot CRM integration, co-written a Singapore hotel’s statement of work and 16-week plan for Fin across web chat, WhatsApp, Facebook, Instagram and email, attended the briefing for a GenAI virtual-assistant tender and written our follow-up technical questions, answered a payments company’s questions on Intercom security and data residency, been the technical contact for a Singapore home-services platform’s Fin rebooking proof of concept, built an ElevenLabs voice demo for a Taipei hotel, and helped prepare Shokz’s business case and demo for Fin for Salesforce. I also worked our booth with Intercom Fin at TOKEN2049 Singapore.
 
 ## Before that, at PGL Vision
 
@@ -117,13 +124,19 @@ I’m on the team that delivers Intercom Fin, HubSpot, DocuSign and Sumsub for c
 | Data | PostgreSQL, MySQL, DuckDB, MongoDB, Supabase, Firebase, Cloudflare D1 and KV |
 | Cloud and delivery | Cloudflare Workers and Durable Objects, Docker, Kubernetes, AWS, Azure, Vercel, Linux, GitHub Actions, CI/CD, GraalVM native image, Maven |
 | Testing | Vitest, pytest, JUnit, Testcontainers, Playwright, property-based testing, fuzzing, load testing, user acceptance testing, migration validation |
-| Business platforms | Intercom Fin, Zendesk, HubSpot, monday.com, DocuSign IAM, Salesforce, Sumsub, Asana, Telegram and Lark bots |
+| Business platforms | Intercom Fin, Zendesk, HubSpot, monday.com, Docusign IAM, Salesforce, Sumsub, Asana, Telegram and Lark bots |
 | Languages I speak | English (fluent), Mandarin (conversational, used daily at work), Bahasa Malaysia (basic) |
 
-## Certifications
+## Certifications and courses
 
-- **Certified Docusign IAM Implementation Consultant**, Docusign, 2026
-- **Certified Docusign IAM Integration & Extension Developer**, Docusign, 2026
+- **[Certified Docusign IAM Implementation Consultant](https://verify.skilljar.com/c/p5ihdid6x8p5)**, Docusign, 2026
+- **[Certified Docusign IAM Integration & Extension Developer](https://verify.skilljar.com/c/f7m3cp8qw8x4)**, Docusign, 2026
+- **[Building with the Claude API](https://academy.claude.com/verify/2b64cf932757282a3df16ded98efa2d9)** (course), Anthropic, 2026
+- **[Deploying Claude Enterprise with confidence](https://academy.claude.com/verify/b09e2d73ddde52687771cb41ced8ec11)** (course), Anthropic, 2026
+- **[Building effective human-agent teams](https://academy.claude.com/verify/56b02826d63f90ab1cd0e0c10614242d)** (course), Anthropic, 2026
+- **[Design and Build Agentic Systems](https://oaiacademy.credential.net/c861667b-cf18-42de-ac1d-c27ca4031bc2)** (course), OpenAI, 2026
+- **[Designing and implementing a conversational framework for support teams](https://credentials.intercom.com/841a218f-8d18-49b3-b556-cc59fc6b137b)** (course), Intercom, 2026
+- **[Delivering a world-class customer support experience](https://credentials.intercom.com/3deee513-401e-4820-8824-1707aef96bd6)** (course), Intercom, 2026
 - **Asana Partner Foundations** (9 courses), Asana, 2026
 - **Make Partner Sales Training**, Make, 2026
 
