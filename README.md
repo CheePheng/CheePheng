@@ -134,6 +134,8 @@ I’m on the team that delivers Intercom Fin, HubSpot, Docusign and Sumsub for c
 
 ## Certifications and courses
 
+The certificates from Docusign, Intercom and Asana are in my English name, Matthew Ng.
+
 - **[Certified Docusign IAM Implementation Consultant](https://verify.skilljar.com/c/p5ihdid6x8p5)**, Docusign, 2026
 - **[Certified Docusign IAM Integration & Extension Developer](https://verify.skilljar.com/c/f7m3cp8qw8x4)**, Docusign, 2026
 - **[Building with the Claude API](https://academy.claude.com/verify/2b64cf932757282a3df16ded98efa2d9)** (course), Anthropic, 2026
@@ -142,7 +144,7 @@ I’m on the team that delivers Intercom Fin, HubSpot, Docusign and Sumsub for c
 - **[Design and Build Agentic Systems](https://oaiacademy.credential.net/c861667b-cf18-42de-ac1d-c27ca4031bc2)** (course), OpenAI, 2026
 - **[Designing and implementing a conversational framework for support teams](https://credentials.intercom.com/841a218f-8d18-49b3-b556-cc59fc6b137b)** (course), Intercom, 2026
 - **[Delivering a world-class customer support experience](https://credentials.intercom.com/3deee513-401e-4820-8824-1707aef96bd6)** (course), Intercom, 2026
-- **Asana Partner Foundations** (9 courses), Asana, 2026
+- **[Asana Foundations](https://certifications.asana.com/2375d5d0-2c4f-4e54-a0e3-157abdfe011c)** (skill badge) and **Asana Partner Foundations** (9 courses), Asana, 2026
 - **Make Partner Sales Training**, Make, 2026
 
 ## Education
