@@ -28,55 +28,60 @@ Personal projects. Click a picture to open the demo.
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://cheepheng.github.io/#/ai/late-check-in"><img src="assets/demo-late-check-in.jpg" width="100%" alt="Late Check-in: a street of twelve houses at night, above a guest’s phone with the answer, a logbook of the agent’s steps, and a note for the morning"></a>
+<p><b><a href="https://cheepheng.github.io/#/ai/late-check-in">Late Check-in</a></b>: an AI agent at the night desk of twelve invented holiday homes. It finds the answer in each home’s house book, keeps the door codes safe and wakes a person only when it can’t wait. On 120 new conversations, written by another AI, it gets <b>104 right, against 89</b> for a plain chatbot with the same model, books and rules. On every push, CI kills its workers at random while 120 guests write, and each guest still gets exactly one right answer. The demo runs the real Python in your browser, with recorded AI answers.</p>
+<p><sub>Python, LangGraph, FastAPI, Redis, Milvus, n8n, Nginx, Vue, WebAssembly. <a href="https://github.com/CheePheng/LateCheckIn">Code on GitHub</a></sub></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://cheepheng.github.io/#/integrations/moving-day"><img src="assets/demo-moving-day.jpg" width="100%" alt="Moving Day: a berth permit in an old Lotus Notes window beside the same record in the new database, and between them a checker that has found a wrong fee"></a>
 <p><b><a href="https://cheepheng.github.io/#/integrations/moving-day">Moving Day</a></b>: a data migration in C#. An invented harbour office leaves Lotus Notes for SQL Server, and nothing may get lost. CI kills workers at random and cuts off the database while <b>41,000 records</b> move, and a checker with its own code then accounts for every record and file. To test the checker, CI hides <b>440 mistakes</b>, and it has to find them all. The demo runs the real C# in your browser.</p>
 <p><sub>C#, .NET 10, Blazor, SQL Server, Azurite, Terraform, Prometheus, Grafana, Elasticsearch. <a href="https://github.com/CheePheng/MovingDay">Code on GitHub</a></sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://cheepheng.github.io/#/ai/hold-the-page"><img src="assets/demo-hold-the-page.jpg" width="100%" alt="Hold the Page: a wall of 48 small web pages with photos of cats, some of them still being written, and four workers above it that you can stop"></a>
 <p><b><a href="https://cheepheng.github.io/#/ai/hold-the-page">Hold the Page</a></b>: a Laravel queue with an Angular dashboard. An AI writes the web pages of 48 invented shops. Before one goes online, <b>seventeen checks</b> in plain code read it beside the shop’s fact sheet. On every push, CI kills queue workers at random while <b>1,000 pages</b> are made, and none is lost or goes online twice. The demo runs the real Laravel in your browser, with recorded AI answers.</p>
 <p><sub>PHP 8.5, Laravel 13, Angular 22, MySQL, Redis, PHPUnit, WebAssembly. <a href="https://github.com/CheePheng/HoldThePage">Code on GitHub</a></sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://cheepheng.github.io/#/integrations/seat-rush"><img src="assets/demo-seat-rush.jpg" width="100%" alt="Seat Rush: a concert seat map with 262 seats left, and a message that the bank timed out but the seat is still held"></a>
 <p><b><a href="https://cheepheng.github.io/#/integrations/seat-rush">Seat Rush</a></b>: a concert-ticket rush where you race 3,000 bots for 432 seats. The Java engine <b>never sells a seat twice or charges anyone twice</b>, even when the bank times out mid-payment. On every push, CI runs its 266 tests on PostgreSQL 18 and plays a whole show in its native image.</p>
 <p><sub>Java 25, Spring Boot 4.2, PostgreSQL 18, GraalVM native image, Testcontainers. <a href="https://github.com/CheePheng/SeatRush">Code on GitHub</a></sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://cheepheng.github.io/#/ai/ask-the-shelf"><img src="assets/demo-ask-the-shelf.jpg" width="100%" alt="Ask the Shelf: “How much are eggs in JB?” answered with a typical price of RM 13.50 and a price chart"></a>
 <p><b><a href="https://cheepheng.github.io/#/ai/ask-the-shelf">Ask the Shelf</a></b>: answers questions about grocery prices in Malaysia, in English or Malay, from 46.6 million government survey prices. The model only writes a checked plan and never sees a price. On 54 test questions it gets <b>49 right, against 24</b> for the same model writing SQL.</p>
 <p><sub>TypeScript, Python, DuckDB, Cloudflare Workers, Workers AI. <a href="https://github.com/CheePheng/AskTheShelf">Code on GitHub</a></sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://cheepheng.github.io/#/integrations/bothways"><img src="assets/demo-bothways.jpg" width="100%" alt="Bothways: a sales CRM and a project board side by side, kept in sync, above a list of things that can go wrong"></a>
 <p><b><a href="https://cheepheng.github.io/#/integrations/bothways">Bothways</a></b>: a two-way sync between a sales CRM and project boards that stays correct through repeated, late and lost webhooks, rate limits, outages, crashes and clashing edits. A deterministic simulator runs <b>2,000 random failure scenarios</b> with no duplicates or lost edits, and you can switch off each protection to see what breaks.</p>
 <p><sub>TypeScript, React, Vitest, fast-check, Cloudflare Workers. <a href="https://github.com/CheePheng/Bothways">Code on GitHub</a></sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://cheepheng.github.io/#/ai/countercheck"><img src="assets/demo-countercheck.jpg" width="100%" alt="Countercheck: an in-tray of supplier invoices beside one invoice whose bank details have changed"></a>
 <p><b><a href="https://cheepheng.github.io/#/ai/countercheck">Countercheck</a></b>: an accounts-payable assistant. A model reads each invoice and quotes the page for every field; code checks the quotes, matches invoices to purchase orders and deliveries, and posts each approval exactly once. It gets <b>28 of 28</b> test invoices right with no false approvals, where a template parser reads 7.</p>
 <p><sub>Python, TypeScript, pydantic, Cloudflare Workers, Workers AI. <a href="https://github.com/CheePheng/Countercheck">Code on GitHub</a></sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://cheepheng.github.io/#/ai/support-desk"><img src="assets/demo-support-agent.jpg" width="100%" alt="The Obverse support agent: a customer’s return started in the chat, beside every step the agent took to answer"></a>
 <p><b><a href="https://cheepheng.github.io/#/ai/support-desk">Obverse support agent</a></b>: a support chat for an invented online store that answers with sources, looks up orders, starts returns and hands over to a person when it should. The rules live in code, every reply is checked before it’s sent, and it can’t be talked into a refund. With Gemma 4 26B it passes <b>49 of 53</b> practice chats, against 36 for Mistral Small 3.1.</p>
 <p><sub>TypeScript, React, Cloudflare Workers, D1, Workers AI</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://cheepheng.github.io/#/ai/incident-lens"><img src="assets/demo-incidentlens.jpg" width="100%" alt="IncidentLens: “An AI that works out why a website broke”, with a recorded investigation of a slow checkout to replay"></a>
 <p><b><a href="https://cheepheng.github.io/#/ai/incident-lens">IncidentLens</a></b>: an agent that works out why a website is slow or failing through ten read-only MCP tools, then writes a root-cause report with every quote checked against the data. On seven simulated incidents it finds the cause in <b>five</b> and ignores a prompt injection planted in the logs. Every recorded run is published, right or wrong.</p>
 <p><sub>TypeScript, MCP, Cloudflare Workers, Workers AI, Durable Objects. <a href="https://github.com/CheePheng/IncidentLens">Code on GitHub</a></sub></p>
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://cheepheng.github.io/#/showcase"><img src="assets/demo-website-showcase.jpg" width="100%" alt="Eight of the twelve sites in the website showcase, as small screenshots"></a>
+<td width="50%" valign="top">
+<a href="https://cheepheng.github.io/#/showcase"><img src="assets/demo-website-showcase.jpg" width="100%" alt="Nine of the twelve sites in the website showcase, as small screenshots"></a>
 <p><b><a href="https://cheepheng.github.io/#/showcase">Website showcase</a></b>: twelve motion-design websites I’ve built, from three.js product scenes to shoppable lookbooks, running live inside my portfolio with desktop, tablet and phone views.</p>
 <p><sub>TypeScript, React, three.js, Web Components, Tailwind CSS, Web Animations API</sub></p>
 </td>
@@ -123,20 +128,20 @@ I’m on the team that delivers Intercom Fin, HubSpot, Docusign and Sumsub for c
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-  <img src="assets/skills-light.svg" width="860" alt="Icons for TypeScript, JavaScript, Java, Go, Python, PHP, C#, React, Next.js, Angular, Astro, Tailwind CSS, Electron, Node.js, Spring, Laravel, .NET, GraphQL, Cloudflare, Cloudflare Workers, PostgreSQL, MySQL, Redis, MongoDB, Supabase, Elasticsearch, Docker, Kubernetes, Terraform, AWS, Azure, Linux, GitHub Actions, Prometheus, Grafana and Vitest.">
+  <img src="assets/skills-light.svg" width="860" alt="Icons for TypeScript, JavaScript, Java, Go, Python, PHP, C#, Bash, React, Next.js, Angular, Vue, Astro, Tailwind CSS, Electron, Node.js, Spring, Laravel, .NET, FastAPI, GraphQL, Cloudflare, Cloudflare Workers, PostgreSQL, MySQL, Redis, MongoDB, Supabase, Elasticsearch, Docker, Kubernetes, Nginx, Terraform, AWS, Azure, Linux, GitHub Actions, Prometheus, Grafana and Vitest.">
 </picture>
 </p>
 
 | Area | What I use |
 | --- | --- |
 | Programming languages | TypeScript, JavaScript, Java, Go, Python, C#, SQL, PHP, C++, Bash |
-| AI and agents | LLM agents and tool calling, evals, RAG, MCP, structured outputs, document extraction, voice agents, with Workers AI, Claude API, Gemini API, Groq, Ollama and ElevenLabs |
-| Frontend | React, Next.js, Angular, Astro, Vite, Tailwind CSS, shadcn/ui, Motion, three.js, Preact, Zustand, Electron, Ionic, WebAssembly, Web Speech API, PWAs, Blazor |
-| Backend and APIs | Node.js, Spring Boot, Laravel, ASP.NET Core MVC, EF Core, gRPC, REST, GraphQL, webhooks, OAuth 2.0, WebAuthn passkeys, SIP, microservices |
+| AI and agents | LLM agents and tool calling, LangGraph, evals, RAG, vector databases (Milvus), MCP, structured outputs, document extraction, voice agents, with Workers AI, Claude API, Gemini API, Groq, Ollama and ElevenLabs |
+| Frontend | React, Next.js, Angular, Vue, Astro, Vite, Tailwind CSS, shadcn/ui, Motion, three.js, Preact, Zustand, Electron, Ionic, WebAssembly, Web Speech API, PWAs, Blazor |
+| Backend and APIs | Node.js, Spring Boot, Laravel, FastAPI, ASP.NET Core MVC, EF Core, gRPC, REST, GraphQL, webhooks, OAuth 2.0, WebAuthn passkeys, SIP, microservices |
 | Data | PostgreSQL, MySQL, SQL Server, Redis, Elasticsearch, DuckDB, MongoDB, Supabase, Firebase, Cloudflare D1 and KV |
-| Cloud and delivery | Cloudflare Workers and Durable Objects, Docker, Kubernetes, Terraform, AWS, Azure, Vercel, Linux, GitHub Actions, CI/CD, GraalVM native image, Maven |
+| Cloud and delivery | Cloudflare Workers and Durable Objects, Docker, Kubernetes, Terraform, AWS, Azure, Vercel, Linux, Nginx, GitHub Actions, CI/CD, GraalVM native image, Maven |
 | Testing and monitoring | Vitest, pytest, JUnit, PHPUnit, Testcontainers, Playwright, test-driven development, property-based testing, fuzzing, load testing, user acceptance testing, migration validation, Prometheus, Grafana |
-| Business platforms | Intercom Fin, Zendesk, HubSpot, monday.com, Docusign IAM, Salesforce, Sumsub, Asana, Telegram and Lark bots |
+| Business platforms | Intercom Fin, Zendesk, HubSpot, monday.com, Docusign IAM, n8n, Salesforce, Sumsub, Asana, Telegram and Lark bots |
 | Languages I speak | English (fluent), Mandarin (conversational, used daily at work), Bahasa Malaysia (basic) |
 
 ## Certifications and courses
